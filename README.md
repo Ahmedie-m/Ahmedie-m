@@ -19,6 +19,7 @@ Most of my day-job work lives in private repositories. The projects below are my
 
 | Project | What it does |
 |---|---|
+| [Magpie](https://github.com/Ahmedie-m/magpie) | A service-first interface for the Grafana LGTM stack: a service catalog, a page per service and a trace view, on the Grafana you already run. [Live demo](https://ahmedie-m.github.io/magpie/). Early development. |
 | [runner-failover](https://github.com/Ahmedie-m/runner-failover) | When GitHub refuses a GitHub Actions job, run it on your own machine instead, on Linux, Windows or macOS. On the [GitHub Marketplace](https://github.com/marketplace/actions/runner-failover). |
 | [batchit](https://github.com/Ahmedie-m/batchit) | Batch any Python iterator by count, weight, elapsed time or a mix, with no dependencies. Built for Kafka consumers, database cursors and API streams. [On PyPI](https://pypi.org/project/batchit/). |
 
